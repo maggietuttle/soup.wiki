@@ -1,3 +1,12 @@
+The grammar below uses the following conventions:
+
+- An element in `ALLCAPS` represents a terminal "token" (see [tokens](https://github.com/dylanjtuttle/soup/wiki/Lexical-Structure#tokens))
+- `{x}` represents zero or more occurrences of `x`. 
+- `[x]` represents one or more occurrences of `x`.
+- `<x>` represents either `x` or nothing (`x` is optional).
+- `x | y` represents either `x` or `y`
+
+
 ```
 start                   : {globaldeclarations}
                         ;
@@ -12,7 +21,7 @@ type                    : BOOLEAN
                         | INT
                         ;
 
-globaldeclarations      : [globaldeclaration]+
+globaldeclarations      : [globaldeclaration]
                         ;
 
 globaldeclaration       : variabledeclaration
@@ -29,13 +38,13 @@ identifier              : ID
 functiondeclaration     : functionheader block
                         ;
 
-functionheader          : FUNC functiondeclarator RETURNS [type | VOID]
+functionheader          : FUNC functiondeclarator RETURNS (type | VOID)
                         ;
 
-functiondeclarator      : identifier OPENPAR {formalparameterlist} CLOSEPAR
+functiondeclarator      : identifier OPENPAR <formalparameterlist> CLOSEPAR
                         ;
 
-formalparameterlist     : formalparameter [COMMA formalparameter]*
+formalparameterlist     : formalparameter {COMMA formalparameter}
                         ;
 
 formalparameter         : type identifier
@@ -47,10 +56,10 @@ mainfunctiondeclaration : FUNC mainfunctiondeclarator RETURNS VOID block
 mainfunctiondeclarator  : MAIN OPENPAR CLOSEPAR
                         ;
 
-block                   : OPENBRACE {blockstatements} CLOSEBRACE
+block                   : OPENBRACE blockstatements CLOSEBRACE
                         ;
 
-blockstatements         : [blockstatement]+
+blockstatements         : [blockstatement]
                         ;
 
 blockstatement          : variabledeclaration
@@ -94,9 +103,6 @@ unaryexpression         : MINUS unaryexpression
                         | postfixexpression
                         ;
 
-
-
-
 multiplicativeexpression: unaryexpression multiplicativerhs
                         ;
 
@@ -107,9 +113,6 @@ multiplicativerhs	: MULT unaryexpression multiplicativerhs
 			| /* nothing */
 			;
 
-
-
-
 additiveexpression      : multiplicativeexpression additiverhs
                         ;
 
@@ -117,9 +120,6 @@ additiverhs		: PLUS multiplicativeexpression additiverhs
 			| MINUS multiplicativeexpression additiverhs
 			| /* nothing */
 			;
-
-
-
 
 relationalexpression    : additiveexpression relationalrhs
                         ;
@@ -131,9 +131,6 @@ relationalrhs		: LT additiveexpression relationalrhs
 			| /* nothing */
 			;
 
-
-
-
 equalityexpression      : relationalexpression equalityrhs
                         ;
 
@@ -142,26 +139,17 @@ equalityrhs		: EQ relationalexpression equalityrhs
 			| /* nothing */
 			;
 
-
-
-
 conditionalandexpression: equalityexpression conditionalandrhs
                         ;
 
 conditionalandrhs	: {AND equalityexpression conditionalandrhs}
 			;
 
-
-
-
 conditionalorexpression : conditionalandexpression conditionalorrhs
                         ;
 
 conditionalorrhs	: {OR conditionalandexpression conditionalorrhs}
 			;
-
-
-
 
 assignmentexpression    : conditionalorexpression
                         | assignment
