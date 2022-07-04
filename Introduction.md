@@ -1,5 +1,3 @@
-# Introduction
-
 ## Where did soup come from?
 
 soup is based on a language called "J--", which was developed by my university compiler construction professor. J-- was itself created as a simplified version of Java with the intention of easing students in to compiler design by only featuring the most necessary, bare-bones aspects of a programming language. For example, it doesn't have for loops, because you can make a for loop out of a while loop.
