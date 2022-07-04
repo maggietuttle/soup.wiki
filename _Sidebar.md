@@ -1,3 +1,3 @@
 # soup Documentation
 
-- [[https://github.com/dylanjtuttle/soup/wiki/Introduction]]
+- [Introduction](https://github.com/dylanjtuttle/soup/wiki/Introduction)
