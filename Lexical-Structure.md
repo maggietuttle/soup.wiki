@@ -1,3 +1,17 @@
+- [Encoding](#encoding)
+- [Ignored](#ignored)
+    - [Whitespace](#whitespace)
+    - [Comments](#comments)
+- [Tokens](#tokens)
+    - [Identifiers](#identifiers)
+    - [Integer Literals](#integer-literals)
+    - [String Literals](#string-literals)
+    - [Boolean Literals](#boolean-literals)
+    - [Reserved Words](#reserved-words)
+    - [Operators](#operators)
+    - [Separators](#separators)
+    - [End Of File](#end-of-file)
+
 ## Encoding
 soup only accepts [ASCII encoding](https://www.asciitable.com/), although not all ASCII characters are necessarily represented in a valid token.
 
