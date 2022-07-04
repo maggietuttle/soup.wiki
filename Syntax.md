@@ -142,13 +142,13 @@ equalityrhs		: EQ relationalexpression equalityrhs
 conditionalandexpression: equalityexpression conditionalandrhs
                         ;
 
-conditionalandrhs	: {AND equalityexpression conditionalandrhs}
+conditionalandrhs	: <AND equalityexpression conditionalandrhs>
 			;
 
 conditionalorexpression : conditionalandexpression conditionalorrhs
                         ;
 
-conditionalorrhs	: {OR conditionalandexpression conditionalorrhs}
+conditionalorrhs	: <OR conditionalandexpression conditionalorrhs>
 			;
 
 assignmentexpression    : conditionalorexpression
