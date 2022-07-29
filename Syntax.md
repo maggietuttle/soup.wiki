@@ -30,6 +30,7 @@ globaldeclaration       : variabledeclaration
                         ;
 
 variabledeclaration     : type identifier SEMICOLON
+                        | type identifier ASSIGN assignmentexpression SEMICOLON
                         ;
 
 identifier              : ID
