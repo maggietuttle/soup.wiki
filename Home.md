@@ -15,6 +15,7 @@ soup is a very simple programming language built by Dylan Tuttle in 2022 complet
 - [ ] Arrays
 - [ ] For loops over arrays
 - [ ] Else-if construct
+- [ ] Structs
 - [ ] File I/O
 - [ ] Floats and doubles
 - [ ] Exceptions that can be thrown?
