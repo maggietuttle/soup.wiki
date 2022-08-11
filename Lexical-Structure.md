@@ -53,7 +53,7 @@ An "Integer Literal" consists of one or more digits and can only be represented 
 Note that the definition of an integer literal does not include an optional hyphen `-` to indicate negative numbers. Negative numbers are represented in the compiler as a unary minus operator applied to an integer literal.
 
 ### String Literals
-A "String Literal" consists of zero or more characters contained within two quotation marks `"`. The following escape sequences are supported:
+A "String Literal" consists of zero or more characters contained within two quotation marks `"`. The following escape characters are supported:
 - `\b`
 - `\f`
 - `\t`
