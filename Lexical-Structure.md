@@ -30,7 +30,7 @@ soup only accepts [ASCII encoding](https://www.asciitable.com/), although not al
 ## Tokens
 
 ### Identifiers
-An "Identifier" is an unlimited-length sequence of alphabetic characters, digits, and underscores. An identifier cannot start with a digit. soup also has 11 reserved words (see reserved words) plus the boolean literals `true` and `false`, and none of these cannot be reused as identifiers. The following are examples of valid identifiers:
+An "Identifier" is an unlimited-length sequence of alphabetic characters, digits, and underscores. An identifier cannot start with a digit. soup also has 11 reserved words (see [Reserved Words](#reserved-words)) plus the boolean literals `true` and `false`, and none of these cannot be reused as identifiers. The following are examples of valid identifiers:
 - `identifier`
 - `iden_tifier`
 - `_ID`
