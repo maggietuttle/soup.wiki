@@ -65,4 +65,4 @@ Finally, you can see that we've now finished defining the set of instructions co
 
 ## Next steps
 
-Now that you've written and (hopefully) understand your first soup program, go forth and write some more! Reading pages like [Lexical Structure](https://github.com/dylanjtuttle/soup/wiki/Lexical-Structure) may be a good next step. Have fun!!
+Now that you've written and (hopefully) understand your first soup program, go forth and write some more! Reading pages like [Lexical Structure](https://github.com/dylanjtuttle/soup/wiki/Lexical-Structure), [Control Flow](https://github.com/dylanjtuttle/soup/wiki/Control-Flow), and [Built in Functions](https://github.com/dylanjtuttle/soup/wiki/Built-in-Functions) may be a good next step. Have fun!!
