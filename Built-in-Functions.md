@@ -11,16 +11,19 @@ soup comes with a function to immediately halt execution of a program and exit w
 Consider the following examples:
 
 ```
-// This program has performed wonderfully! It's time to exit gracefully, tell the OS that this execution was successful:
+// This program has performed wonderfully!
+// It's time to exit gracefully,
+// tell the OS that this execution was successful:
 exit(0);
 ```
 
 ```
-// Oh no, something has gone wrong during the running of this program! Tell the OS that this execution was unsuccessful:
+// Oh no, something has gone wrong during the running of this program!
+// Tell the OS that this execution was unsuccessful:
 exit(1);
 ```
 
-Typically, an exit code of 0 indicates that a program executed successfully, and an exit code of any value except zero indicates that a program executed unsuccessfully in some way. The exact meanings of the different exit values are different for many architectures, but on most UNIX systems, these are what some of the error exit codes mean: [Exit codes with special meanings](https://tldp.org/LDP/abs/html/exitcodes.html#EXITCODESREF).
+Typically, an exit code of 0 indicates that a program executed successfully, and an exit code of any value except zero indicates that a program executed unsuccessfully in some way. The exact meanings of the different exit values are different for many architectures, but on most UNIX systems, here's what some of the error exit codes mean: [Exit codes with special meanings](https://tldp.org/LDP/abs/html/exitcodes.html#EXITCODESREF).
 
 ## printf
 
