@@ -2,6 +2,16 @@
 
 soup is a very simple programming language built by Dylan Tuttle in 2022 completely from scratch in Rust.
 
+## Table of Contents
+
+- [Home](https://github.com/dylanjtuttle/soup/wiki)
+- [Introduction](https://github.com/dylanjtuttle/soup/wiki/Introduction)
+- [Getting Started](https://github.com/dylanjtuttle/soup/wiki/Getting-Started)
+- [Lexical Structure](https://github.com/dylanjtuttle/soup/wiki/Lexical-Structure)
+- [Syntax](https://github.com/dylanjtuttle/soup/wiki/Syntax)
+- [Control Flow (incomplete)](https://github.com/dylanjtuttle/soup/wiki/Control-Flow)
+- [Built in Functions](https://github.com/dylanjtuttle/soup/wiki/Built-in-Functions)
+
 ## To-do
 
 ### Additions planned for soup v2
