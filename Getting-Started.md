@@ -37,7 +37,7 @@ func main() returns void {
 
 - First, the `func` keyword tells the compiler that we're defining a function. A function is basically a set of instructions that we want to group together so that we can tell the computer to run them in order.
 
-- This function, as we've specified right after the `func` keyword, is called `main`. In soup, the "main" function is a special function, because it tells the compiler that this is the first thing we want to run when we're running this program. Every soup file must have exactly one "main" function.
+- This function, as we've specified right after the `func` keyword, is called `main`. In soup, the "main" function is a special function, because it tells the compiler that the instructions we've written inside are the very first instructions we want to run when we execute this program. Every soup file must have exactly one "main" function.
 
 - The `()` that comes right after the `main` are specifying the 'parameters' of the function. This can be used to pass data from one function to another. Since there is nothing between the parentheses, it means that this function has no parameters. In soup, the main function is not allowed to have any parameters, since there is no data that you could pass to it.
 
