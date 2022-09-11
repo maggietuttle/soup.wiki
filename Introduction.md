@@ -1,10 +1,10 @@
 ## Where did soup come from?
 
-soup is based on a language called "J--", which was developed by my university compiler construction professor. J-- was itself created as a simplified version of Java with the intention of easing students in to compiler design by only featuring the most necessary, bare-bones aspects of a programming language. For example, it doesn't have for loops, because you can make a for loop out of a while loop.
+soup is based on a language called "J--", which was developed by my university Compiler Construction professor. J-- was itself created as a simplified version of Java with the intention of easing students in to compiler design by only featuring the most necessary, bare-bones aspects of a programming language. For example, it doesn't have for loops, because you can make a for loop out of a while loop.
 
 ## J-- vs soup
 
-To prove that I haven't just copied and pasted my final project for my compiler construction class, here are a few key differences between the soup compiler and my J-- compiler from that class (**so far**):
+To prove that soup isn't just J-- with a more delicious name, and that I haven't just copied and pasted my final project for my Compiler Construction class, here are a few key differences (so far) between the soup compiler and my J-- compiler from that class:
 
 - I wrote my J-- compiler in C, and I was allowed to ignore dynamic memory deallocation. Obviously, since the entire point of Rust is to ensure memory safety, this wasn't an option for the soup compiler. One of the major learning experiences that I'm getting from developing this compiler is learning how to design a compiler 'properly', without lazily allocating memory on the heap and then moving on without cleaning up after myself.
 
