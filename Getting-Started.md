@@ -5,7 +5,7 @@ First, ensure you've [installed the compiler](https://github.com/dylanjtuttle/so
 Now we can get started!
 
 ## Hello World
-Let's write your first program! Create a file called `helloworld.soup` on your machine, and enter the following lines:
+Let's write your first program! Create a file called `helloworld.soup` on your machine, and write the following lines:
 
 ```
 func main() returns void {
@@ -61,7 +61,96 @@ func main() returns void {
 }
 ```
 
-Finally, you can see that we've now finished defining the set of instructions comprising this `main` file and we can close the brackets defining these instructions. You're all done!
+Finally, you can see that we've now finished defining the set of instructions comprising this `main` file and we can close the brackets defining these instructions. Awesome!
+
+## Adding another function
+
+Let's change up our program a little bit and practice writing a function that uses parameters and return values. Edit your `helloworld.soup` file like so:
+
+```
+func main() returns void {
+    int number = 1;
+
+    printf("number = {}\n", number);
+    
+    number = add_one(number);
+
+    printf("number = {}\n", number);
+}
+
+func add_one(int number_to_add) returns int {
+    return number_to_add + 1;
+}
+```
+
+Now go back to your terminal, and once again enter the command
+
+Now open a terminal in the same directory as your new `helloworld.soup` file and enter the following command:
+
+```
+soup helloworld.soup
+```
+
+And this time, the output in your terminal should look like:
+
+```
+number = 1
+number = 2
+```
+
+### Explanation
+
+Okay, we've added a few new features to our program! Let's go over what we've changed.
+
+```
+    int number = 1;
+```
+
+- First, we've *defined* a *variable*. You can think of a variable as a little container that can hold one piece of data. With this line, we've told the compiler that we want to define a variable called `number` which can hold an `int` (an integer). Including the `int` at the beginning of the line is like signing a little contract with the compiler saying that the little container we've called `number` is only allowed to hold an `int`, so if you try to put anything else into the container, the compiler will complain that you've voided the contract.
+
+- We've also told the compiler that we're going to put a value of `1` into this variable. Luckily, `1` is an `int`, so the compiler isn't going to complain. You don't have to put something in the variable right away, you can just define a name for it with a line like `int number;`
+
+> What happens if you define a variable without giving it a value? Try running a program that defines a variable without giving it a value and then prints it and see what happens!
+
+```
+    printf("number = {}\n", number);
+```
+
+- Okay this looks familiar, we're printing something again! But what's different? This time, we're taking advantage of one of the nicest features of the built-in `printf` function, *printing format strings*. By taking advantage of format strings, you can cleverly insert the values of variables into the strings you print using a set of braces `{}`.
+
+- For each set of braces you include in a format string, you pass another argument into `printf`, and the extra arguments get inserted into the string in the order they appear in the function call! So in this example, the variable `number` is equal to `1`, so a `1` gets inserted into the format string in place of the first (and in this case, only) set of braces, and you end up with `number = 1` getting printed to the console. Pretty cool, right?
+
+```
+    number = add_one(number);
+```
+
+- Now we're putting a whole new value into our `number` variable, and the value is coming from the result of this call to the `add_one` function. You can update your variables to hold new values whenever and however many times you want, but be careful, because the old value gets thrown in the garbage once you update the variable!
+
+- We're starting to get used to how functions work. You declare the name of the function, and then pass arguments in if there are any parameters you need to satisfy. This time, there's also data being returned back from the function. In this case, we want to store that new data somewhere, so we throw away the old value stored in `number` and put it there. This only works if the function we're calling actually returns a value. If it doesn't then we'd be trying to store *nothing* in `number`!
+
+```
+    printf("number = {}\n", number);
+```
+
+- Same call to `printf` as before, but now that `number` holds the value `2`, it prints `number = 2` instead of `number = 1`.
+
+```
+func add_one(int number_to_add) returns int {
+```
+
+- Alright, now we've reached the definition of the `add_one` function we called earlier.
+
+- This function accepts one parameter, namely an `int` called `number_to_add`. So, when we call `add_one`, we need to make sure we pass in one `int` as an argument, which we did! We should note that `number_to_add` is now a variable that we can use within this function, similar to but completely separate from the variable `number` that we passed into this function from the `main` function. Essentially what we've done here is taken the value stored in `number` and copied it into this new variable called `number_to_add`, which we can now use until the end of this `add_one` function.
+
+- In addition to accepting one parameter, this function also returns an int, so we need to make sure that the last instruction of this function is it returning a value (specifically an `int`) back to the function that called it. Let's take a look at the single instruction specified in this function:
+
+```
+    return number_to_add + 1;
+```
+
+- So we can confirm that we have satisfied the requirements of this function, because the last instruction executed specifies that we `return` the value stored in the variable `number_to_add`, but we add `1` to that value first.
+
+- And that's it!
 
 ## Next steps
 
