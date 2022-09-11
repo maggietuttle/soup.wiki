@@ -41,7 +41,7 @@ func main() returns void {
 
 - The `()` that comes right after the `main` are specifying the 'parameters' of the function. This can be used to pass data from one function to another. Since there is nothing between the parentheses, it means that this function has no parameters. In soup, the main function is not allowed to have any parameters, since there is no data that you could pass to it.
 
-- After the `()` we see `returns void`. Every function in soup can either return a value or not. This is a way to pass data back out of a function. After the `returns` keyword, we either specify the data type of the data that we want to return (for example, `int` or `bool`) or `void` to indicate that this function does not return anything. In soup, the main function is not allowed to return a value because there is nothing to return a value to.
+- After the `()` we see `returns void`. Every function in soup can either return a value or not. This is a way to pass data back out of a function. After the `returns` keyword, we either specify the data type of the data that we want to return (for example, `int` or `bool`) or `void` to indicate that this function does not return anything. In soup, the main function is not allowed to return a value because there is nowhere to return that value to.
 
 - The last thing we see on the first line is `{`. Of course, once we define a function we need to tell it what to do. The instructions we want this function to perform when we run it are contained within a set of braces `{}`.
 
