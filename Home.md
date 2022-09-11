@@ -4,12 +4,12 @@ soup is a very simple programming language built by Dylan Tuttle in 2022 complet
 
 ## Table of Contents
 
-- [Home](https://github.com/dylanjtuttle/soup/wiki)
 - [Introduction](https://github.com/dylanjtuttle/soup/wiki/Introduction)
 - [Getting Started](https://github.com/dylanjtuttle/soup/wiki/Getting-Started)
 - [Lexical Structure](https://github.com/dylanjtuttle/soup/wiki/Lexical-Structure)
 - [Syntax](https://github.com/dylanjtuttle/soup/wiki/Syntax)
 - [Control Flow (incomplete)](https://github.com/dylanjtuttle/soup/wiki/Control-Flow)
+- [Data Types (unfinished)](https://github.com/dylanjtuttle/soup/wiki/Data-Types)
 - [Built in Functions](https://github.com/dylanjtuttle/soup/wiki/Built-in-Functions)
 
 ## To-do
