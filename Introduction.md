@@ -10,8 +10,8 @@ To prove that I haven't just copied and pasted my final project for my compiler 
 
 - Although I was given the option not to, I chose to use scanner and parser generator tools in my J-- compiler. This made the development of those components somewhat easier, but another learning experience I wanted to gain from this compiler was how an ad-hoc scanner and recursive descent parser actually work, hands-on.
 
-- Somewhat embarrassingly, I didn't actually end the class with a fully functioning compiler. I struggled with the storage of register data before function calls in certain edge cases, and simply didn't bother supporting a case in which a user makes a function with more parameters than there are parameter passing registers in MIPS assembly. I plan to rectify that embarrassment and create a fully functional compiler for soup.
+- Somewhat embarrassingly, I didn't actually end the class with a fully functioning compiler. I struggled with the storage of register data before function calls in certain edge cases, and simply didn't bother supporting a case in which a user makes a function with more parameters than there are parameter passing registers in MIPS assembly. I have rectified that embarrassment and can proudly declare that neither of these issues exist in the soup compiler
 
-- We were instructed to transcompile J-- to MIPS assembly so that the output could be executed on the MIPS emulator on our university's Linux servers, but I will be transcompiling soup to ARMv8 assembly (and possibly adding x86 support someday) for executing on my personal M1 Macbook.
+- We were instructed to compile J-- to MIPS assembly so that the output could be executed on the MIPS emulator on our university's Linux servers, but I will be compiling soup to Apple M1 ARMv8 assembly (and possibly adding x86 support someday) for running on my personal M1 Macbook.
 
 - I have added some of my own personal syntactic flair to soup, for example, the `func function_name() returns void {}` function declaration style, not requiring boolean expressions in if statements/while loops to be wrapped in parentheses, and requiring the main function to be called `main()`.
