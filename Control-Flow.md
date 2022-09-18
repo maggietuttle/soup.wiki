@@ -130,7 +130,7 @@ x = 4
 x = 5
 ```
 
-An easily forgotten detail about while loops is forgetting to update the condition that keeps the `while` loop looping. Consider the same example, but with the easily forgotten `x += 1` line omitted:
+An oft-forgotten aspect of writing while loops is the crucial updating of the condition that keeps the `while` loop looping. Consider the same example, but with the easily forgettable `x += 1` line omitted:
 
 ```
 int x = 1;
