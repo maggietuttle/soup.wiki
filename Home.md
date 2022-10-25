@@ -31,3 +31,4 @@ soup is a very simple programming language built by Dylan Tuttle in 2022 complet
 - [ ] Floats and doubles
 - [ ] Exceptions that can be thrown?
 - [ ] Try/catch blocks?
+- [ ] Compilation of multiple files
